@@ -1,0 +1,75 @@
+.about-banner {
+  padding-top: 96px;
+  padding-bottom: 96px;
+  background:
+    linear-gradient(rgba(46, 11, 36, 0.8), rgba(176, 16, 90, 0.6)),
+    url("../images/join-group.jpg") center 28% / cover;
+}
+
+.centre { text-align: center; }
+.centre::after { margin-left: auto; margin-right: auto; }
+
+.who {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.who img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 16px 16px 0 var(--gold);
+}
+
+.motto {
+  font: 700 1.5rem "Montserrat", Arial, sans-serif;
+  color: var(--pink);
+}
+
+.guides { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.guides .card { padding: 32px 24px; text-align: center; border-top: 6px solid var(--pink); }
+.guides h3 { color: var(--pink); }
+
+.leaders { grid-template-columns: repeat(4, 1fr); text-align: center; }
+.leaders .card p { color: var(--pink); font-weight: bold; }
+
+.initials {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 16px;
+  line-height: 72px;
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: white;
+  background: var(--pink);
+  border: 4px solid var(--gold);
+  border-radius: 50%;
+  line-height: 64px;
+}
+
+.invite { text-align: center; background: var(--grey); }
+.invite h2::after { margin-left: auto; margin-right: auto; }
+
+@media (max-width: 760px) {
+  .who { grid-template-columns: 1fr; }
+  .leaders { grid-template-columns: 1fr 1fr; }
+}
+
+.leader-photos {
+  display: grid;
+  grid-template-columns: 1.333fr 0.75fr 1.333fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.leader-photos img {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+}
+
+@media (max-width: 760px) {
+  .leader-photos { grid-template-columns: 1fr 1fr; }
+  .leader-photos { grid-template-columns: 1fr; }
+}

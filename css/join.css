@@ -1,0 +1,23 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+
+form .button { align-self: flex-start; }
+
+.join-photo {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  border-radius: 14px;
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join and Contact | Rotaract Club, UMU Lubaga</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/join.css">
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Rotaract Club badge">
+      <span>Rotaract Club<br><small>UMU Lubaga Campus</small></span>
+    </a>
+    <button type="button" id="menu-button" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="join.html" aria-current="page">Join &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banner">
+      <h1>Join and contact</h1>
+      <p>Guests are always welcome.</p>
+    </div>
+
+    <section>
+      <img class="join-photo" src="images/join-group.jpg" alt="Club members holding the Rotaract photo frame">
+      <h2>How to join</h2>
+      <ol>
+        <li>Send us a message using the form below.</li>
+        <li>Attend our events and meet the members.</li>
+        <li>Fill in the membership form.</li>
+      </ol>
+      <p>Members must be 18 or older and pay club dues.</p>
+      <p><a class="button" href="https://www.rotaractrubaga.org/get-involved/join-us" target="_blank" rel="noopener">Membership form</a></p>
+    </section>
+
+    <section id="reasons">
+      <h2>4 reasons to join</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/namuwongo-donation.jpg" alt="Opportunities to serve">
+          <h3>Opportunities to serve</h3>
+          <p>Take part in community projects.</p>
+        </div>
+        <div class="card">
+          <img src="images/frame-two.jpg" alt="Professional networking">
+          <h3>Professional networking</h3>
+          <p>Meet leaders and entrepreneurs.</p>
+        </div>
+        <div class="card">
+          <img src="images/celebration.jpg" alt="Building friendships">
+          <h3>Building friendships</h3>
+          <p>Make friends in Rotaract clubs worldwide.</p>
+        </div>
+        <div class="card">
+          <img src="images/awareness.jpg" alt="Personal development">
+          <h3>Personal development</h3>
+          <p>Grow in public speaking and planning.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shaded" id="contact">
+      <h2>Contact us</h2>
+      <p>
+        <a href="https://www.instagram.com/umurotaractrubaga/" target="_blank" rel="noopener">Instagram</a> |
+        <a href="https://vm.tiktok.com/ZS95rLp9XQKde-PeIHy/" target="_blank" rel="noopener">TikTok</a> |
+        <a href="https://chat.whatsapp.com/HBikjVsdugM7mPTtYSWQV5" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+      <form name="contact" method="POST" action="/thanks.html" data-netlify="true" id="contact-form">
+        <input type="hidden" name="form-name" value="contact">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" maxlength="300" required></textarea>
+        <small id="count">0 / 300</small>
+        <button type="submit" class="button">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <h3>Rotaract Club</h3>
+        <p>UMU Lubaga Campus<br>Service above self</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="about.html">About us</a><br><a href="events.html">Our events</a><br><a href="join.html">Join the club</a></p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p>
+        <a href="https://www.instagram.com/umurotaractrubaga/" target="_blank" rel="noopener">Instagram</a> |
+        <a href="https://vm.tiktok.com/ZS95rLp9XQKde-PeIHy/" target="_blank" rel="noopener">TikTok</a> |
+        <a href="https://chat.whatsapp.com/HBikjVsdugM7mPTtYSWQV5" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

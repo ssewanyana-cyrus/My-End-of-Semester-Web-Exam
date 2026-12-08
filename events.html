@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events | Rotaract Club, UMU Lubaga</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/events.css">
+  <link rel="icon" href="images/logo.png">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Rotaract Club badge">
+      <span>Rotaract Club<br><small>UMU Lubaga Campus</small></span>
+    </a>
+    <button type="button" id="menu-button" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="join.html">Join &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="banner">
+      <h1>Events</h1>
+      <p>What is coming up and what we have done.</p>
+    </div>
+
+    <p class="jump">
+      <a href="#upcoming">Upcoming</a>
+      <a href="#past">Past events</a>
+      <a href="#posters">Posters</a>
+      <a href="#gallery">Gallery</a>
+    </p>
+
+    <section class="shaded" id="upcoming">
+      <h2>Upcoming activities</h2>
+      <div class="grid">
+        <div class="card">
+          <img src="images/awareness.jpg" alt="Members gathered in a classroom">
+          <h3>Friday meeting</h3>
+          <p><strong>Every Friday</strong></p>
+          <p>Meet members and plan our activities.</p>
+          <button type="button" class="button add-button" data-name="Friday meeting">Add to my list</button>
+        </div>
+        <div class="card">
+          <img src="images/aerobics.jpg" alt="People doing dance aerobics">
+          <h3>Aerobics</h3>
+          <p><strong>End of every month</strong></p>
+          <p>Keep fit and have fun together.</p>
+          <button type="button" class="button add-button" data-name="Aerobics">Add to my list</button>
+        </div>
+        <div class="card">
+          <img src="images/namuwongo-team.jpg" alt="Club members out in the community">
+          <h3>Community clean-up (proposed)</h3>
+          <p><strong>Once a month</strong></p>
+          <p>Clean a street, market or drainage area near campus.</p>
+          <button type="button" class="button add-button" data-name="Community clean-up">Add to my list</button>
+        </div>
+      </div>
+
+      <div class="my-list">
+        <h3>My list (<span id="list-count">0</span>)</h3>
+        <ul id="list-items"></ul>
+        <a class="button" id="list-send" href="join.html#contact" hidden>Send my list to the club</a>
+      </div>
+    </section>
+
+    <section id="past">
+      <h2>Past events</h2>
+      <article class="event">
+        <div class="event-text">
+          <p class="tag">Community service</p>
+          <h3>Namuwongo Donation</h3>
+          <p>Our members took food, baby diapers and sweets to families in Namuwongo.</p>
+        </div>
+        <div class="pics album">
+          <button type="button" class="photo" aria-label="Enlarge photo: The team at Namuwongo"><img src="images/namuwongo-team.jpg" alt="The team at Namuwongo"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Handing over supplies"><img src="images/namuwongo-donation.jpg" alt="Handing over supplies"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: A resident with the club frame"><img src="images/namuwongo-frame.jpg" alt="A resident with the club frame"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Members with supplies"><img src="images/namuwongo-supplies.jpg" alt="Members with supplies"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Children with members"><img src="images/namuwongo-children.jpg" alt="Children with members"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Children receiving sweets"><img src="images/namuwongo-line.jpg" alt="Children receiving sweets"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Visiting homes"><img src="images/namuwongo-alley.jpg" alt="Visiting homes"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Arriving with donations"><img src="images/namuwongo-members.jpg" alt="Arriving with donations"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Carrying food to families"><img src="images/carrying-food.jpg" alt="Carrying food to families"></button>
+        </div>
+      </article>
+      <article class="event">
+        <div class="event-text">
+          <p class="tag">Health</p>
+          <h3>HIV Awareness</h3>
+          <p>Members shared ribbons and HIV prevention messages with students and staff on campus.</p>
+        </div>
+        <div class="pics">
+          <button type="button" class="photo" aria-label="Enlarge photo: Member holding an HIV awareness sign"><img src="images/hiv-awareness.jpg" alt="Member holding an HIV awareness sign"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Members after the session"><img src="images/awareness.jpg" alt="Members after the session"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Pinning a ribbon"><img src="images/ribbon-1.jpg" alt="Pinning a ribbon"></button>
+          <button type="button" class="photo" aria-label="Enlarge photo: Pinning a ribbon on campus"><img src="images/ribbon-2.jpg" alt="Pinning a ribbon on campus"></button>
+        </div>
+      </article>
+      <article class="event">
+        <div class="event-text">
+          <p class="tag">4 September 2026</p>
+          <h3>Freshers Ball</h3>
+          <p>A 90s themed night at Resource Center Rubaga, welcoming new students.</p>
+        </div>
+        <div class="pics one">
+          <button type="button" class="photo" aria-label="Enlarge photo: Members at the Freshers Ball"><img src="images/freshers-ball.jpg" alt="Members at the Freshers Ball"></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="shaded" id="posters">
+      <h2>Event posters</h2>
+      <div class="posters">
+        <div class="card">
+          <button type="button" class="photo" aria-label="Enlarge photo: Dance Fitness Fellowship poster"><img src="images/dance-fitness.jpg" alt="Dance Fitness Fellowship poster"></button>
+          <h3>Dance Fitness Fellowship</h3>
+          <p>25 September, 5:00 PM, UMU Rubaga</p>
+        </div>
+        <div class="card">
+          <button type="button" class="photo" aria-label="Enlarge photo: Palooza art exhibition poster"><img src="images/palooza.jpg" alt="Palooza art exhibition poster"></button>
+          <h3>Palooza Art Exhibition</h3>
+          <p>19 September 2025, UMU Rubaga Campus</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Photo gallery</h2>
+      <div class="gallery">
+        <button type="button" class="photo" aria-label="Enlarge photo: Group photo with the frame"><img src="images/join-group.jpg" alt="Group photo with the frame"></button>
+        <button type="button" class="photo" aria-label="Enlarge photo: Club team in vests"><img src="images/about-group.jpg" alt="Club team in vests"></button>
+        <button type="button" class="photo" aria-label="Enlarge photo: Members celebrating"><img src="images/celebration.jpg" alt="Members celebrating"></button>
+        <button type="button" class="photo" aria-label="Enlarge photo: Two members with the frame"><img src="images/frame-two.jpg" alt="Two members with the frame"></button>
+      </div>
+    </section>
+
+    <dialog id="viewer">
+      <img id="viewer-image" src="images/logo.png" alt="">
+      <button type="button" class="button" id="viewer-close">Close</button>
+    </dialog>
+  </main>
+
+  <footer>
+    <div class="footer-columns">
+      <div>
+        <h3>Rotaract Club</h3>
+        <p>UMU Lubaga Campus<br>Service above self</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <p><a href="about.html">About us</a><br><a href="events.html">Our events</a><br><a href="join.html">Join the club</a></p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p>
+        <a href="https://www.instagram.com/umurotaractrubaga/" target="_blank" rel="noopener">Instagram</a> |
+        <a href="https://vm.tiktok.com/ZS95rLp9XQKde-PeIHy/" target="_blank" rel="noopener">TikTok</a> |
+        <a href="https://chat.whatsapp.com/HBikjVsdugM7mPTtYSWQV5" target="_blank" rel="noopener">WhatsApp</a>
+      </p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/my-list.js"></script>
+</body>
+</html>
